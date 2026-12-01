@@ -3,17 +3,17 @@
 
 ## Kontekst
 
-W poprzedniej wersji Notatnika dane były przechowywane w pliku `notatki.json` w katalogu `%LocalAppData%\notatnik`. Każda notatka zawierała tytuł, treść i datę utworzenia. Format JSON pozwalał aplikacji przechowywać uporządkowane dane.
+W Budowie 2 porównano pięć wariantów tej samej prośby o zapisanie notatki. Najlepiej czytelny okazał się Markdown z nagłówkiem dla każdej notatki. Format musi pozwalać na otwieranie i edytowanie danych w dowolnym edytorze tekstowym.
 
 ## Decyzja
 
-W poprzedniej wersji projektu zastosowano format JSON. W nowej wersji rozważamy wykorzystanie zwykłego pliku tekstowego Markdown, aby notatki można było odczytywać i edytować również bez uruchamiania aplikacji.
+Wybieramy jeden plik `notatki.md`. Każda notatka będzie zapisana jako nagłówek `##` zawierający datę, godzinę i tytuł. Treść notatki znajdzie się pod nagłówkiem. Najnowsza notatka będzie umieszczana na górze pliku.
 
 ## Odrzucone
 
-- JSON — jest wygodny dla programu, ale mniej czytelny dla człowieka w zwykłym edytorze tekstu.
+- JSON — jest czytelny dla programu, ale mniej wygodny dla człowieka w zwykłym edytorze tekstowym.
 - Osobny plik dla każdej notatki — powoduje powstawanie dużej liczby plików i utrudnia zarządzanie nimi.
 
 ## Skutki
 
-Markdown zwiększa czytelność i umożliwia edycję notatek w różnych edytorach. Wadą jest konieczność samodzielnego przetwarzania struktury pliku przez aplikację. Dodawanie nowych notatek na początku pliku wymaga przepisania jego zawartości przy każdym zapisie.
+Plik Markdown można łatwo otworzyć i edytować bez uruchamiania aplikacji. Wadą jest konieczność przepisania całego pliku przy każdym zapisie nowej notatki na górze. To utrudnienie należy uwzględnić w kryteriach specyfikacji.
