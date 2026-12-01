@@ -1,8 +1,8 @@
-# Notatnik — konstytucja
+# Notatnik-v2 — konstytucja
 
-1. Notatnik jest programem do zapisywania krótkich notatek na jednym komputerze, dla jednej osoby.
-2. Notatki są zwykłym plikiem tekstowym, który można otworzyć i edytować w dowolnym edytorze tekstu.
-3. Program nigdy nie wysyła danych poza komputer użytkownika.
-4. Interfejs programu jest w języku polskim i obsługuje polskie znaki.
-5. Program nie korzysta z dodatkowych bibliotek poza tymi dostarczonymi przez szablon projektu.
-6. Żadna specyfikacja funkcji nie może być sprzeczna z konstytucją. Każda zmiana konstytucji wymaga osobnej, zapisanej decyzji.
+1. Program jest przeznaczony dla jednej osoby korzystającej z jednego komputera.
+2. Wszystkie dane użytkownika pozostają na jego komputerze i nie są wysyłane do zewnętrznych usług.
+3. Notatki są przechowywane w formacie tekstowym, który można odczytać poza programem.
+4. Program jest dostępny w języku polskim i poprawnie obsługuje polskie znaki.
+5. Program nie wymaga połączenia z internetem do korzystania z podstawowych funkcji.
+6. Rozwój programu musi zachować prywatność danych i możliwość korzystania z notatek bez usług zewnętrznych.

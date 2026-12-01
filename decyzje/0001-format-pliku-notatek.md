@@ -1,18 +1,24 @@
 # 0001 — Format pliku z notatkami
 
-**Kontekst:**
+## Kontekst
 
-Notatki muszą być możliwe do otwarcia w każdym edytorze tekstowym, zgodnie z drugim punktem konstytucji. W Budowie 2 porównano pięć wariantów tej samej prośby. Najbardziej czytelny okazał się Markdown z nagłówkiem dla każdej notatki.
+W Budowie 2 mój Notatnik zapisywał notatki w formacie JSON. Dane znajdowały się w pliku `notatki.json`, w katalogu `%LOCALAPPDATA%\notatnik`.
 
-**Decyzja:**
+Każda notatka zawierała tytuł, treść oraz datę utworzenia. Dzięki temu program mógł odczytywać zapisane dane po ponownym uruchomieniu.
 
-Wszystkie notatki będą przechowywane w jednym pliku `notatki.md`. Każda notatka będzie zapisana jako osobna sekcja rozpoczynająca się nagłówkiem `##`, zawierającym datę, godzinę i tytuł. Treść notatki będzie znajdować się pod nagłówkiem. Najnowsza notatka będzie umieszczana na górze pliku.
+## Decyzja
 
-**Odrzucone:**
+Dla projektu Notatnik-v2 wybieram format JSON i jeden plik `notatki.json` przechowujący wszystkie notatki.
 
-- JSON — jest wygodny dla programu, ale mniej czytelny dla człowieka w zwykłym edytorze tekstowym.
-- Osobny plik dla każdej notatki — po pewnym czasie powodowałby powstanie dużej liczby plików i bałaganu w folderze.
+Format pozwala przechowywać dane w uporządkowanej strukturze, w której każda notatka ma osobne pola: tytuł, treść i datę utworzenia.
 
-**Skutki:**
+## Odrzucone
 
-Format Markdown pozwala łatwo odczytać i poprawić notatki bez uruchamiania programu. Jednak umieszczanie najnowszej notatki na górze wymaga przepisania całego pliku przy każdym zapisie. Może to utrudnić zapisywanie danych i musi zostać uwzględnione w przyszłych kryteriach akceptacji.
+- Markdown — jest bardziej czytelny dla człowieka, ale wymaga ustalenia sposobu rozpoznawania poszczególnych pól i oddzielania notatek.
+- Osobny plik dla każdej notatki — powodowałby powstawanie dużej liczby plików i utrudniał zarządzanie nimi.
+
+## Skutki
+
+JSON ułatwia programowi odczytywanie i zapisywanie uporządkowanych danych.
+
+Jednocześnie plik jest mniej wygodny do ręcznego edytowania niż prosty dokument Markdown. Nieprawidłowa składnia JSON może utrudnić odczyt wszystkich notatek. Program musi więc prawidłowo obsługiwać błędy odczytu i zapisu oraz chronić istniejące dane przed przypadkowym nadpisaniem.
