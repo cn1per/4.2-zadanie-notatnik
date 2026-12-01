@@ -1,19 +1,26 @@
-
 # 0001 — Format pliku z notatkami
 
 ## Kontekst
 
-W Budowie 2 porównano pięć wariantów tej samej prośby o zapisanie notatki. Najlepiej czytelny okazał się Markdown z nagłówkiem dla każdej notatki. Format musi pozwalać na otwieranie i edytowanie danych w dowolnym edytorze tekstowym.
+Notatnik służy do zapisywania krótkich notatek na jednym komputerze. Dane muszą być dostępne również po ponownym uruchomieniu programu.
 
 ## Decyzja
 
-Wybieramy jeden plik `notatki.md`. Każda notatka będzie zapisana jako nagłówek `##` zawierający datę, godzinę i tytuł. Treść notatki znajdzie się pod nagłówkiem. Najnowsza notatka będzie umieszczana na górze pliku.
+Wybrano format JSON. Wszystkie notatki są przechowywane w jednym pliku `notatki.json` w lokalnym katalogu danych użytkownika.
 
-## Odrzucone
+Każda notatka zawiera:
+- tytuł,
+- treść,
+- datę i godzinę utworzenia.
 
-- JSON — jest czytelny dla programu, ale mniej wygodny dla człowieka w zwykłym edytorze tekstowym.
-- Osobny plik dla każdej notatki — powoduje powstawanie dużej liczby plików i utrudnia zarządzanie nimi.
+## Odrzucone rozwiązania
 
-## Skutki
+- Markdown — jest czytelny dla człowieka, ale wymaga dodatkowego sposobu rozpoznawania pól notatki.
+- Osobny plik dla każdej notatki — powodowałby powstawanie dużej liczby plików.
 
-Plik Markdown można łatwo otworzyć i edytować bez uruchamiania aplikacji. Wadą jest konieczność przepisania całego pliku przy każdym zapisie nowej notatki na górze. To utrudnienie należy uwzględnić w kryteriach specyfikacji.
+## Konsekwencje
+
+- Dane można odczytać poza programem.
+- Wszystkie notatki znajdują się w jednym pliku.
+- Program musi obsługiwać odczyt i zapis JSON.
+- Należy przewidzieć brak pliku oraz niepoprawne dane.
