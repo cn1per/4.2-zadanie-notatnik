@@ -1,14 +1,14 @@
 # Analiza zasad projektu Notatnik-v2
 
-## 1. Konstytucja
+## 1. Plik reguł
 
-Zasady określające podstawowe założenia projektu, których nie powinny zmieniać pojedyncze funkcje.
+Zasady określające sposób pisania i modyfikowania kodu oraz plików projektu.
 
-- **5.** Program jest dla jednej osoby na jednym komputerze.
-- **9.** Dane nigdy nie opuszczają komputera użytkownika.
-- **2.** Program nie wymaga połączenia z internetem.
+- **1.** Metoda nie może być dłuższa niż dwadzieścia linii.
+- **8.** Nie zmieniaj plików, o które nie było prośby.
+- **10.** Wszystkie pliki w UTF-8.
 
-**Uwaga dotycząca zdania 2:** można je uznać za element konstytucji, jeśli praca offline jest niezmiennym założeniem projektu. Jeśli jest to tylko wymaganie aktualnej wersji, należy przenieść je do specyfikacji.
+**Zdanie 10 jest dwuznaczne:** jeśli dotyczy sposobu zapisywania wszystkich plików projektu, jest regułą pracy z plikami. Jeśli UTF-8 jest niezmiennym wymaganiem dotyczącym danych programu, może być zasadą konstytucji.
 
 ## 2. Specyfikacja
 
@@ -19,31 +19,33 @@ Wymagania opisujące konkretne zachowanie programu.
 - **7.** Notatki sortujemy od najnowszej.
 - **11.** Program uruchamia się w mniej niż dwie sekundy.
 
-## 3. Reguły pracy z plikami
+## 3. Konstytucja
 
-Zasady dotyczące sposobu organizowania i modyfikowania kodu oraz plików projektu.
+Zasady, które muszą pozostać prawdziwe niezależnie od dodawanych funkcji.
 
-- **1.** Metoda nie może być dłuższa niż dwadzieścia linii.
-- **8.** Nie zmieniaj plików, o które nie było prośby.
-- **10.** Wszystkie pliki w UTF-8.
+- **5.** Program jest dla jednej osoby na jednym komputerze.
+- **9.** Dane nigdy nie opuszczają komputera użytkownika.
+- **2.** Program nie wymaga połączenia z internetem.
 
-**Uwaga dotycząca zdania 10:** można je uznać za regułę pracy z plikami, ponieważ określa sposób zapisywania plików w projekcie.
+**Zdanie 2 jest dwuznaczne:** jeśli program ma zawsze działać bez internetu, jest to zasada konstytucji. Jeśli brak internetu dotyczy tylko aktualnej wersji, należy umieścić je w specyfikacji.
 
-## 4. Decyzje architektoniczne
+## 4. Zapis decyzji
 
-Zapisane wybory dotyczące sposobu realizacji projektu i rezygnacji z określonych rozwiązań.
+Dokumentowanie wyborów projektowych, ich uzasadnienia i odrzuconych alternatyw.
 
 - **4.** Wybraliśmy Markdown zamiast JSON, bo plik ma być czytelny w edytorze.
 - **12.** Zrezygnowaliśmy z wyszukiwania w tej wersji, bo wydłużyłoby tydzień o drugi.
 
 ## 5. Zasada z GitHub Spec Kit
 
-Przykładowa zasada z szablonu GitHub Spec Kit:
+Przykładowa zasada z szablonu konstytucji GitHub Spec Kit:
 
-**„Constitution supersedes all other practices”** – konstytucja projektu ma pierwszeństwo przed pozostałymi praktykami.
+**Constitution supersedes all other practices.**
 
-Źródło: https://github.com/github/spec-kit
+Oznacza to, że konstytucja ma pierwszeństwo przed pozostałymi praktykami i zasadami projektu.
 
-Data zapoznania się ze źródłem: 01.12.2026.
+Źródło: https://github.com/github/spec-kit/blob/main/templates/constitution-template.md
 
-W przypadku prostego notatnika rozbudowana hierarchia zasad byłaby niepotrzebna, ponieważ projekt ma niewiele funkcji i niew
+Data sprawdzenia źródła: 01.12.2026.
+
+W przypadku prostego notatnika rozbudowana konstytucja z wieloma artykułami i procedurami byłaby bez sensu, ponieważ projekt ma niewielki zakres i wystarczy kilka podstawowych zasad.
