@@ -64,9 +64,9 @@ Kiedy użytkownik zapisze nową notatkę, to lista zostanie odświeżona i poka�
 Sprawdzenie: zapisać notatkę i sprawdzić, czy pojawiła się na liście.
 
 ### 3. Bezpieczny zapis
-Kiedy zapis notatki zakończy się błędem, to program poinformuje użytkownika o problemie i nie usunie wcześniej zapisanych notatek.
+Kiedy użytkownik zapisuje nową notatkę, to program zachowuje wcześniej zapisane notatki.
 
-Sprawdzenie: zasymulować błąd zapisu i sprawdzić komunikat oraz zawartość pliku.
+Sprawdzenie: zapisać kilka notatek i sprawdzić, czy wszystkie znajdują się w pliku.
 
 ### 4. Pusta notatka
 Kiedy użytkownik spróbuje zapisać notatkę bez tytułu i treści, to program nie zapisze pustego wpisu.
