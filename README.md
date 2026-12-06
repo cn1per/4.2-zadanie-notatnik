@@ -81,16 +81,34 @@ Sprawdzenie: zapisać kilka notatek, zamknąć program, uruchomić go ponownie i
 ## Prompt z pokazu rozdzielony na cztery pliki
 
 ### 1. Konstytucja
-Tutaj należy umieścić zasady, które obowiązują cały projekt.
+W prompcie brakowało osobnego zestawu niezmiennych zasad projektu, które obowiązywałyby niezależnie od dodawanych funkcji.
 
 ### 2. Specyfikacja
-Tutaj należy umieścić informacje o celu programu, użytkowniku, funkcjach, ograniczeniach i kryteriach akceptacji.
+Do specyfikacji należą wymagania funkcjonalne:
+- Tworzenie i usuwanie zestawów fiszek.
+- Dodawanie, edytowanie i usuwanie fiszek.
+- Sprawdzanie odpowiedzi i oznaczanie poziomu opanowania.
+- Powracanie do trudniejszych fiszek wcześniej.
+- Zapisywanie danych między uruchomieniami.
+- Wyświetlanie przykładowych zestawów.
+- Polska wersja interfejsu i instrukcja obsługi.
 
 ### 3. Plan
-Tutaj należy umieścić sposób realizacji projektu, potrzebne pliki i kolejność ich tworzenia.
+Do planu należą decyzje techniczne:
+- C# i .NET 8.
+- WPF jako framework interfejsu.
+- Windows jako platforma.
+- Nazwa projektu: Fiszki.
+- Utworzenie projektu w bieżącym katalogu.
+- Ograniczenie dodatkowych bibliotek NuGet.
 
 ### 4. Zadania
-Tutaj należy umieścić konkretne kroki implementacji oraz warunki ich ukończenia.
+Do zadań należą konkretne czynności i sprawdzenia:
+- Utworzenie projektu.
+- Implementacja wymaganych funkcji.
+- Uruchomienie `dotnet build` bez błędów.
+- Sprawdzenie działania przez `dotnet run`.
+- Przygotowanie README z instrukcją uruchomienia i informacją o niezrealizowanych elementach.
 
 ### Brakujący plik
-Prompt nie zawierał osobnego pliku z decyzjami. Przez to agenci musieli samodzielnie podejmować decyzje dotyczące niejasnych wymagań, co mogło prowadzić do różnych rozwiązań.
+W prompcie brakowało osobnej konstytucji projektu. W rezultacie agenci musieli samodzielnie podejmować decyzje dotyczące m.in. formatu przechowywania danych, algorytmu powtórek i porównywania odpowiedzi. Zapisane w `DECISIONS.md` wybory pozwalały zobaczyć, jak nieprecyzyjne wymagania prowadzą do różnych rozwiązań.
