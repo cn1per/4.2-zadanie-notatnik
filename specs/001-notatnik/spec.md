@@ -82,3 +82,4 @@ Sprawdzenie: zapisać co najmniej trzy notatki, zamknąć program, uruchomić go
 - [DO USTALENIA] Czy notatka z tytułem, ale bez treści, powinna być zapisywana?
 - [DO USTALENIA] Czy notatka z treścią, ale bez tytułu, powinna być zapisywana?
 - [DO USTALENIA] Co powinno się stać, gdy plik `notatki.md` jest otwarty w innym programie podczas próby zapisu?
+
