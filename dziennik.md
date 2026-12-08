@@ -104,3 +104,36 @@ Konstytucja projektu powinna być przestrzegana na każdym etapie pracy. Plan ni
 ### Wniosek
 
 Przygotowany plan jest zgodny z założeniami projektu. Pozwala realizować implementację etapami i kontrolować, czy wszystkie wymagania specyfikacji zostały spełnione.
+
+
+## Zadanie 4.7 – Przejście na model Spec-anchored
+
+### Cel
+Określenie zmian potrzebnych do przejścia z modelu Spec-first na model Spec-anchored.
+
+### Obecny sposób pracy
+
+W modelu Spec-first specyfikacja jest przygotowywana przed rozpoczęciem implementacji. Następnie służy jako punkt odniesienia podczas tworzenia aplikacji, ale nie musi być regularnie aktualizowana.
+
+### Proponowane zmiany
+
+Aby przejść na model Spec-anchored, należy:
+
+1. Traktować specyfikację jako stały punkt odniesienia podczas całego procesu tworzenia aplikacji.
+2. Aktualizować `specs/001-notatnik/spec.md` za każdym razem, gdy zmieniają się wymagania projektu.
+3. Przed rozpoczęciem nowych funkcjonalności sprawdzać ich zgodność ze specyfikacją.
+4. Aktualizować plan i zadania implementacyjne po wprowadzeniu zmian.
+5. Dokumentować ważne decyzje projektowe w katalogu `decyzje`.
+6. Sprawdzać, czy gotowa implementacja nadal spełnia kryteria akceptacji.
+
+### Korzyści
+
+- Mniejsze ryzyko rozbieżności między dokumentacją a kodem.
+- Łatwiejsze wprowadzanie zmian.
+- Lepsza kontrola nad rozwojem aplikacji.
+- Większa przewidywalność pracy.
+- Łatwiejsze wykrywanie błędów i brakujących funkcjonalności.
+
+### Wniosek
+
+Przejście na model Spec-anchored polega przede wszystkim na regularnym wykorzystywaniu i aktualizowaniu specyfikacji podczas całego procesu implementacji. Dzięki temu dokumentacja pozostaje aktualna i odzwierciedla rzeczywisty stan projektu.
